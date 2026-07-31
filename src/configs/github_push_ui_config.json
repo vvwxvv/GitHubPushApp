@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "IMG Splitter",
+    "logo": "static/cover.png",
+    "size": [540, 900],
+    "accent": "#d2edf2",
+    "accent_hover": "#d2edf2"
+  },
+  "params": [
+    {
+      "name": "folder_path",
+      "type": "folder",
+      "label": "Select Project Folder",
+      "required": true
+    }
+  ],
+  "run": {"label": "Push to GitHub"}
+}

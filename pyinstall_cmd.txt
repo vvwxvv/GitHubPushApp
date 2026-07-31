@@ -1,0 +1,1 @@
+pyinstaller --onedir --name "GithubPush" --icon "static\favicon.ico" --add-data "static;static" --add-data "src/configs/github_push_ui_config.json;src/configs" --add-data ".env;." --clean main.py
